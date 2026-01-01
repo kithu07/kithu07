@@ -158,10 +158,23 @@
 
 🌟 These are a few projects that reflect my best work so far. (You can find more on my potfolio/repositories!)
 
-- 🧠 **Evolution Odessey – 2d Platformer Game**: A LÖVE2D platformer game where players evolve through different stages while collecting coins and avoiding obstacles.
-- 🎨 **NinteKadha**: A personalized storytelling app that transforms your search history into an aesthetically beautiful narrative using AI-generated insights and a sleek Next.js interface.
-- 🧠 **Pixel Perfect:** An AI-powered UI testing platform featuring A/B testing, color contrast optimization, and real-time metric visualization. Built a dynamic frontend dashboard using Chart.js and integrated Gemini for intelligent UI insights.
-- 🎮 **Arcade Leaderboard Web App**: Full-stack live leaderboard built for an innovation summit in my college. Players have unique QR code that acts like their game tickets.
+## 🚀 Projects & Work Highlights
+
+- 🚇 **KMRL Project (Private)**  
+  Worked on an internal finacne automation project for **Kochi Metro Rail Limited**, focusing on scalable, production-grade solution.  
+
+- 📊 **AdSage AI**  
+  A next-generation marketing intelligence dashboard powered by **multi-persona AI agents** to predict, analyze, and optimize social media campaigns. Enables pre-launch creative validation, audience response prediction, and post-campaign performance insights.
+  
+- 🧠 **Evolution Odyssey – 2D Platformer Game**  
+  A LÖVE2D-based platformer where players evolve through stages while collecting coins and dodging obstacles, blending gameplay mechanics with progression logic.
+
+- 🧠 **Pixel Perfect**  
+  An AI-powered UI testing platform offering A/B testing, color-contrast optimization, and real-time metric visualization. Built a dynamic frontend dashboard using **Chart.js** and integrated **Gemini** for intelligent UI insights.
+
+- 🧩 **Freelance Projects**  
+  Delivered end-to-end solutions across web development, dashboards, and automation for diverse clients, adapting quickly to different domains and requirements.
+
 
 ---
 
