@@ -161,7 +161,7 @@
 ## 🚀 Projects & Work Highlights
 
 - 🚇 **KMRL Project (Private)**  
-  Worked on an internal finacne automation project for **Kochi Metro Rail Limited**, focusing on scalable, production-grade solution.  
+  Worked on an internal finance automation project for **Kochi Metro Rail Limited**, focusing on scalable, production-grade solution.  
 
 - 📊 **AdSage AI**  
   A next-generation marketing intelligence dashboard powered by **multi-persona AI agents** to predict, analyze, and optimize social media campaigns. Enables pre-launch creative validation, audience response prediction, and post-campaign performance insights.
