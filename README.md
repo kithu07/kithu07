@@ -11,7 +11,7 @@
 ---
 
 ## 🌐 Dive Into My World of Code & Creativity  
-✨ 👉 **[Check Out My Portfolio – It's ALIVE!](https://keerthana-portfolio-mu.vercel.app/)**  
+✨ 👉 **[Check Out My Portfolio – It's ALIVE!](https://keerthanaa-ds.vercel.app)**  
 > It's not just a portfolio, it's a playground of my skills, projects, and passion. Come explore!
 
 ---
